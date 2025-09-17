@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.heading{
+    font-size: 120px;
+    /* font-family: "Sour Gummy", sans-serif; */
+    text-align: center;
+    padding: 30px 0;
+    font-weight: 300;
+}
+/* navbar */
+.nav{
+    padding-top: 50px;
+    padding-bottom: 30px;
+}
+.nav ul{
+    display: flex;
+    list-style: none;
+    gap: 60px;
+    justify-content: center;
+    align-items: center;
+}
+.nav ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 25px;
+    font-weight: 500;
+    padding-bottom: 5px;  
+}
+.nav ul li a:hover{
+    border-bottom: 5px solid yellow;
+}
+
+/* banner */
+.banner{
+    padding-top: 50px;
+}
+.banner-div {
+    position: relative;
+    display: inline-block; /* so the text stays on top of the image */
+    width: 100%;
+}
+.banner-img {
+    width: 100%;
+    height: 100vh;
+    display: block;
+    object-fit: cover;
+
+}
+.banner-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 65px;
+    text-align: center;
+    font-weight: 100;
+}
+
+/* blog */
+
+.blog{
+    padding: 100px 30%;
+}
+.blog-head{
+    font-weight: 600;
+    font-size: 40px;
+    padding: 20px;
+    text-align: center;
+}
+.blog-subhead{
+    font-weight: 100;
+    font-size: 30px;
+    padding: 20px;
+    text-align: justify;
+}
+.blog-images{
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
+.blog-img{
+    object-fit: cover;
+    width: 600px;
+    height: 800px;
+    padding: 50px 0;
+}
+
+/* footer */
+
+.footer{
+    padding-top: 100px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+.foot-head{
+    font-weight: 100;
+    color: rgb(56,56,59);
+    font-size: 33px;
+}
+.foot-para{
+    font-weight: 100;
+    color: rgb(56,56,59);
+    font-size: 23px;
+}
+.foot-email{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+}
+.foot-input{
+    padding: 18px;
+    text-align: center;
+    font-size: 15px;
+}
+.foot-btn{
+    display: inline-block;
+    color: wheat;
+    background-color: rgb(56,56,59);
+    padding: 18px 29px;
+    text-decoration: none;
+    font-weight: 100;
+}
+.foot-social ul{
+    display: flex;
+    list-style-type: none;
+    justify-content: center;
+    align-items: center;
+    gap: 19px;
+}
+.foot-copy{
+    font-weight: 100;
+    color: rgb(56,56,59);
+    font-size: 16px;
+    padding-bottom: 50px;
+}
